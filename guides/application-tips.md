@@ -21,17 +21,14 @@ Best practices for applying to cloud credit programs.
 - Team information
 - Accelerator/VC affiliation proof
 
-### 2. Set Up Accounts First
+### 2. Check the application route before creating an account
 
-Many programs require an existing account:
+Before adding a card, check what the provider means by a new customer. A free workspace and a paid subscription can have different consequences.
 
-```
-1. Create free account with provider
-2. Verify email and add payment method
-3. Then apply to startup program
-```
-
-**Why:** Programs often apply credits to existing accounts.
+1. **Check prior use.** [Sentry](https://sentry.io/for/startups/apply/) asks whether you are new to paying for the service. Check your team’s billing history before upgrading.
+2. **Check who needs an introduction.** [Clerk](https://clerk.com/startups) makes the partner field optional. For [Framer](https://www.framer.com/startups/), check the participating partners and previous-use questions first.
+3. **Confirm any affiliation.** If you have a backer, [look up programs that name it](https://creditable.vc/startup-credits-by-investor). Confirm the exact program with your backer and use its private application route if required. Keep invitation links and codes private.
+4. **Use the right account.** If the provider requires an account ID, confirm the workspace with your billing admin. Record the offer, source, date checked, expiry and first paid renewal before activating it.
 
 ---
 
